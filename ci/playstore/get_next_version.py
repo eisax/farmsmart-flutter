@@ -5,6 +5,8 @@ import argparse
 import json
 from versionInfo import VersionInfo
 
+import utils.transport
+import utils.session
 # Declare command-line flags.
 argparser = argparse.ArgumentParser()
 argparser.add_argument('package_name', help='The package name. Example: com.android.sample')

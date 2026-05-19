@@ -16,7 +16,6 @@
 .idea/
 
 # Visual Studio Code related
-.vscode/
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -82,3 +81,5 @@ local.properties
 
 # FVM Version Cache
 .fvm/
+config.bat
+node_modules
